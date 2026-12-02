@@ -250,11 +250,14 @@ dialog{border:0;border-radius:17px;padding:0;box-shadow:0 20px 120px #0005;color
 .affiliation-logos{display:flex;align-items:center;gap:clamp(16px,3vw,36px);margin-top:15px}
 .affiliation-logos img{width:clamp(56px,8vw,90px);height:clamp(42px,6vw,66px);object-fit:contain}
 .affiliation-logos .affiliation-logo-vilab{width:clamp(74px,8vw,103px);height:clamp(34px,5vw,54px)}
+.hero .hero-resources{justify-content:flex-start;gap:8px;margin-top:14px}
+.hero-resources .btn{border-radius:999px;white-space:nowrap}
+.hero-resources .btn:disabled{background:#f2f6f3;color:#52675c;transform:none}
 @media(max-width:620px){
   .hero .hero-brandline .hero-top-icon-wrap{grid-row:1}
   .hero .hero-brandline .hero-brandright{align-self:center}
   .hero-authors{grid-column:1 / -1;text-align:center}
-  .hero-author-list,.author-affiliation,.author-emails,.author-notes,.affiliation-logos{justify-content:center}
+  .hero-author-list,.author-affiliation,.author-emails,.author-notes,.affiliation-logos,.hero .hero-resources{justify-content:center}
   .hero-author-list{gap:5px 12px}
 }
 @media(max-width:420px){
@@ -587,6 +590,20 @@ td{color:#40574c}
     <img src="./assets/logo/chung_ang_univ.png" alt="Chung-Ang University">
     <img class="affiliation-logo-vilab" src="./assets/logo/VIlab.png" alt="VIlab">
     <img src="./assets/logo/CMlab.png" alt="CMlab">
+  </div>
+  <div class="hero-buttons hero-resources" role="group" aria-label="Project resources">
+    <button class="btn" type="button" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8m-8 4h8"/></svg>
+      Paper (TBD)
+    </button>
+    <a class="btn primary" href="https://arxiv.org/abs/2612.01380" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 5l10 4.5L12 14 2 9.5Zm4 2v5a6 6 0 0 0 12 0v-5M2 9.5V16"/></svg>
+      arXiv
+    </a>
+    <button class="btn" type="button" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>
+      Code (TBD)
+    </button>
   </div>
 </div>
 </div>
